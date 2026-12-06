@@ -1,5 +1,8 @@
+com\electricol\ohmielect\dao\CotizacionDAO.class
+com\electricol\ohmielect\controller\CotizacionServlet.class
 com\electricol\ohmielect\controller\UsuarioServlet.class
 com\mycompany\ohmielecusuarios\JakartaRestConfiguration.class
+com\electricol\ohmielect\model\Cotizacion.class
 com\mycompany\ohmielecusuarios\resources\JakartaEE8Resource.class
 com\electricol\ohmielect\dao\UsuarioDAO.class
 com\electricol\ohmielect\model\Usuario.class

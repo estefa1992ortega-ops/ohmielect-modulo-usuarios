@@ -10,9 +10,14 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
+/**
+ * Controlador web (GET y POST) del modulo de usuarios de OhmiElec.
+ * Trazable a casos de uso e historias de usuario de gestion de usuarios.
+ */
 @WebServlet(name = "UsuarioServlet", urlPatterns = {"/UsuarioServlet"})
 public class UsuarioServlet extends HttpServlet {
 
+    private static final String VISTA_USUARIOS = "/usuarios.jsp";
     private final UsuarioDAO usuarioDAO = new UsuarioDAO();
 
     @Override
@@ -80,6 +85,6 @@ public class UsuarioServlet extends HttpServlet {
         List<Usuario> lista = usuarioDAO.listarTodos();
         request.setAttribute("listaUsuarios", lista);
         request.setAttribute("totalUsuarios", lista.size());
-        request.getRequestDispatcher("/index.jsp").forward(request, response);
+        request.getRequestDispatcher(VISTA_USUARIOS).forward(request, response);
     }
 }
